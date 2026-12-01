@@ -68,7 +68,7 @@ export default function HomePage() {
           <select aria-label="Filtrar por sucursal" value={branch} onChange={(event) => setBranch(event.target.value)}>{branches.map((item) => <option key={item}>{item}</option>)}</select>
         </div>
         <div className="product-grid">
-          {filteredProducts.map((product, index) => <article className="product-card" key={product.id}>
+          {filteredProducts.map((product) => <article className="product-card" key={product.id}>
             <button className="product-image" onClick={() => setSelected(product)} aria-label={`Ver ${product.name}`} style={{backgroundImage:`url("${product.image}")`}}><span>{product.featured ? "SELECCIÓN CM" : product.category.toUpperCase()}</span><b>↗</b></button>
             <div className="product-meta"><span>{product.brand}</span><span>{product.branch}</span></div>
             <button className="product-title" onClick={() => setSelected(product)}>{product.name}</button>
