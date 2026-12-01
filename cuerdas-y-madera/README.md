@@ -14,6 +14,10 @@ Plataforma web demostrativa para una tienda de instrumentos musicales. Construid
 - Node.js 20.9+
 - npm
 
+## Integración continua
+
+El workflow de GitHub Actions valida TypeScript, pruebas unitarias, ESLint y build de producción en cada actualización de esta carpeta o Pull Request.
+
 ## Instalación
 ```bash
 cd cuerdas-y-madera
